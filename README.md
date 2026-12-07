@@ -2,8 +2,8 @@
 This is a fork of the OpenZFS 2.4.5 source code that can be installed on Fedora systems that use [kernel-longterm](https://copr.fedorainfracloud.org/coprs/kwizart/kernel-longterm-6.18/) instead of the default kernel.<br>
 The only difference with base source code is into the following files:
 
-* rpm/generic/zfs-dkms.spec.in -> changed `kernel-devel` dependency to `kernel-longterm-devel`
-* rpm/generic/zfs-kmod.spec.in -> changed `kernel-devel` dependency to `kernel-longterm-devel`<br><br>
+* rpm/generic/zfs-dkms.spec.in -> changed `kernel-devel` dependency to `kernel-longterm-devel` only for Fedora
+* rpm/generic/zfs-kmod.spec.in -> changed `kernel-devel` dependency to `kernel-longterm-devel` only for Fedora <br><br>
 
 That's it. That's the whole change. Only tested on Fedora 45. <br><br>
 Below this message there is the original `README.md`.
